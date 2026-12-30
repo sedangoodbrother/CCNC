@@ -1,2 +1,2 @@
-# CCNC
-Common C++ Navidrome Client
+# Phoibos-CCNC
+Phoibos-Common C++ Navidrome Client
